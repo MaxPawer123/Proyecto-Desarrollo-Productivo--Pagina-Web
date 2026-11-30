@@ -14,7 +14,7 @@ export default function ProductosPage() {
       <PageHeader
         eyebrow="Nuestros Productos"
         title="Entregables que quedan en el territorio."
-        description="Tres productos core que fusionan ciencia, tecnología y trabajo comunitario al servicio de las familias productoras."
+        description="Explora los recursos educativos, materiales de difusión y herramientas tecnológicas desarrollados por el equipo multidisciplinario al servicio de las familias productoras."
       />
       <ProductsSection />
     </>

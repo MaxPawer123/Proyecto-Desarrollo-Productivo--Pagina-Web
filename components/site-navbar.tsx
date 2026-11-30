@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useState, useEffect } from "react"
-import { Menu, X } from "lucide-react"
+import { Menu, X, Search } from "lucide-react"
 import Image from "next/image"
 import { cn } from "@/lib/utils"
 const navItems = [
@@ -11,6 +11,7 @@ const navItems = [
   { href: "/historia", label: "Historia" },
   { href: "/actividades", label: "Actividades" },
   { href: "/productos", label: "Productos" },
+  { href: "/memoria", label: "Memoria" },
   { href: "/quienes-somos", label: "Quiénes Somos" },
 ]
 
@@ -62,7 +63,7 @@ export function SiteNavbar() {
           </span>
         </Link>
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 xl:flex">
           {navItems.map((item) => (
             <li key={item.href}>
               <Link
@@ -80,19 +81,22 @@ export function SiteNavbar() {
             </li>
           ))}
         </ul>
+        <div className="flex items-center gap-2">
+        <Link href="/buscar" aria-label="Buscar en el portal" className="inline-flex h-11 w-11 items-center justify-center rounded-full border hover:bg-muted"><Search className="h-5 w-5" aria-hidden="true" /></Link>
         <button
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-foreground hover:bg-muted md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-foreground hover:bg-muted xl:hidden"
           aria-label={open ? "Cerrar menú" : "Abrir menú"}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
+        </div>
       </nav>
 
       {open && (
-        <div className="border-t border-border bg-background md:hidden">
+        <div className="border-t border-border bg-background xl:hidden">
           <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4">
             {navItems.map((item) => (
               <li key={item.href}>

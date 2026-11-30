@@ -18,7 +18,7 @@ export default function ProyectoPage() {
   const tecnologia = projectDeliverables.filter((d) => d.section === "Tecnología")
 
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <PageHeader
         eyebrow="El Proyecto"
         title="Nuestros Entregables e Innovaciones"
@@ -339,6 +339,6 @@ export default function ProyectoPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   )
 }

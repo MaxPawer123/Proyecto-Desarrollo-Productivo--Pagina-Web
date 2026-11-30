@@ -214,8 +214,8 @@ export const products: Product[] = [
   },
 
     {    
-    id: "yapu-aroma-4 ",
-    name: "Video tutorial",
+    id: "yapu-aroma-4",
+    name: "Videotutorial de Yapu Aroma",
     description:
       "Video Tutorial para la utilizacion de la aplicacion Yapu Aroma.",
     category: "Tecnología",
@@ -224,4 +224,13 @@ export const products: Product[] = [
     url: "https://youtube.com/shorts/Vc0Q782yOVw?si=n64CGjC2gZKMDMed",
   },
 
+  {
+    id: "yapu-aroma-tutorial-2",
+    name: "Videotutorial de Yapu Aroma — 2",
+    description: "Recurso audiovisual para conocer el uso de la aplicación Yapu Aroma.",
+    category: "Tecnología",
+    icon: Zap,
+    color: "bg-primary text-primary-foreground",
+    url: "https://youtube.com/shorts/KCSW5Yrjh_A",
+  },
 ]

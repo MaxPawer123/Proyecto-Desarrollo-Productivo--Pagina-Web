@@ -11,6 +11,7 @@ const navItems = [
   { href: "/historia", label: "Historia" },
   { href: "/actividades", label: "Actividades" },
   { href: "/productos", label: "Productos" },
+  { href: "/memoria", label: "Memoria" },
   { href: "/quienes-somos", label: "Quiénes Somos" },
 ]
 
@@ -62,7 +63,7 @@ export function SiteNavbar() {
           </span>
         </Link>
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {navItems.map((item) => (
             <li key={item.href}>
               <Link
@@ -82,7 +83,7 @@ export function SiteNavbar() {
         </ul>
         <button
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-foreground hover:bg-muted md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-foreground hover:bg-muted lg:hidden"
           aria-label={open ? "Cerrar menú" : "Abrir menú"}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
@@ -92,7 +93,7 @@ export function SiteNavbar() {
       </nav>
 
       {open && (
-        <div className="border-t border-border bg-background md:hidden">
+        <div className="border-t border-border bg-background lg:hidden">
           <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4">
             {navItems.map((item) => (
               <li key={item.href}>

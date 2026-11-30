@@ -43,6 +43,7 @@ export function ProjectLegacy() {
         </div>
         <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5">
           <p className="text-sm text-muted-foreground">Detrás de cada material hay un trabajo interdisciplinario y comunitario.</p>
+          <Link href="/memoria" className="text-sm font-semibold text-primary hover:underline">Explorar archivo académico y galería <span aria-hidden="true">↗</span></Link>
           <Link href="/quienes-somos" className="text-sm font-semibold text-primary hover:underline">Conoce al equipo <span aria-hidden="true">↗</span></Link>
         </div>
       </div>

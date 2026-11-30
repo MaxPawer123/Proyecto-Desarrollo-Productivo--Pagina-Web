@@ -73,6 +73,10 @@ La aplicación está desarrollada con React Native, Expo y SQLite, y cuenta con 
 
 > El portal web es una plataforma de difusión. No consume actualmente la API de Yapu Aroma ni administra los registros privados de productores.
 
+## Memoria y archivo académico
+
+La ruta `/memoria` reúne documentos institucionales, diagnósticos, modelos multidisciplinarios y una galería de imágenes de las actividades existentes. La biblioteca de productos permite búsquedas por texto, categoría y formato. Los contadores de inicio se derivan de las fichas del catálogo, no representan métricas de impacto social.
+
 ## Recursos educativos y productos
 
 La plataforma reúne materiales como:

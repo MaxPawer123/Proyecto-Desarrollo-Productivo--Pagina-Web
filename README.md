@@ -16,6 +16,16 @@ El proyecto integra conocimientos técnicos, sociales, económicos y tecnológic
 
 La plataforma reúne diagnósticos multidisciplinarios, modelos de cooperación, actividades de campo, recursos educativos y soluciones de agricultura digital desarrolladas en el marco del proyecto.
 
+## 🎬 Videos del proyecto
+
+Conoce el proyecto de cooperación agropecuaria y la propuesta tecnológica Yapu Aroma a través de los siguientes recursos audiovisuales.
+
+### Presentación del proyecto
+
+[![Ver video de presentación del proyecto en YouTube](https://img.youtube.com/vi/j8GqMQWbbYE/hqdefault.jpg)](https://youtu.be/j8GqMQWbbYE?si=Q2RZXBFE4lO6kQgS)
+
+[▶ Ver presentación del proyecto en YouTube](https://youtu.be/j8GqMQWbbYE?si=Q2RZXBFE4lO6kQgS)
+
 ## Objetivos de la plataforma
 
 - Visibilizar el trabajo multidisciplinario de la universidad en las comunidades.
@@ -59,7 +69,7 @@ Yapu Aroma es una aplicación móvil orientada a la gestión agrícola de famili
 
 La aplicación está desarrollada con React Native, Expo y SQLite, y cuenta con una API REST independiente basada en Node.js, Express y PostgreSQL.
 
-[Repositorio de Yapu Aroma Móvil](https://github.com/MaxPawer123/Proyecto-AgroConecta-Movil)
+[Repositorio de Yapu Aroma Móvil](https://github.com/MaxPawer123/Proyecto-YapuAroma-Movil)
 
 > El portal web es una plataforma de difusión. No consume actualmente la API de Yapu Aroma ni administra los registros privados de productores.
 

@@ -56,6 +56,7 @@ export function SiteFooter() {
                     Productos
                   </Link>
                 </li>
+                <li><Link href="/memoria" className="text-background/85 transition-colors hover:text-accent">Memoria y archivo</Link></li>
                 <li>
                   <Link href="/quienes-somos" className="text-background/85 transition-colors hover:text-accent">
                     Quiénes Somos

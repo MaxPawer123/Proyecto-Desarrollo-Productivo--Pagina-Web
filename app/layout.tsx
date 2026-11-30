@@ -18,7 +18,7 @@ const fraunces = Fraunces({
 })
 
 export const metadata: Metadata = {
-  title: "Cooperacion Agropecuaria a Familias Productoras | Proyecto UMSA en Sica Sica y Patacamaya, Bolivia",
+  title: "Cooperación Agropecuaria a Familias Productoras | Proyecto UMSA en Sica Sica y Patacamaya, Bolivia",
   description:
     "Proyecto universitario UMSA aplicado en las comunidades productoras de Sica Sica y Patacamaya, Bolivia.",
   icons: {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
       },
       {
         url: '/logo.png',
-        type: 'image/svg+xml',
+        type: 'image/png',
       },
     ],
     apple: '/logo.png',
@@ -57,8 +57,9 @@ export default function RootLayout({
         suppressHydrationWarning
         className="font-sans antialiased flex min-h-screen flex-col"
       >
+        <a href="#contenido-principal" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:rounded-md focus:bg-background focus:px-4 focus:py-3 focus:shadow-lg">Saltar al contenido principal</a>
         <SiteNavbar />
-        <main className="flex-1">{children}</main>
+        <main id="contenido-principal" tabIndex={-1} className="flex-1">{children}</main>
         <SiteFooter />
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
